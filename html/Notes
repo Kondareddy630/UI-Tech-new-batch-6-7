@@ -1,0 +1,257 @@
+# UI Technologies
+--------------------------
+1. HTML
+2. CSS
+3. Bootstrap
+4. JavaScript
+5. React
+
+# HTML Notes
+------------------------
+
+1. HTML stands for HyperText Markup Language.
+
+2. It is a standard markup language used to create the webpage structure.
+
+3. Structure means arranging and organizing the content on a webpage.
+
+4. HTML is used to create webpages and add content to a webpage, like headings, paragraphs, images, tables, etc.
+
+5. A collection of webpages is called a website or web application.
+
+6. Using HTML, we can create static and dynamic webpages.
+
+7. But HTML alone adds content to a webpage manually.
+
+8. HTML with JS adds content to a webpage dynamically.
+
+9. HTML is not a programming language. It is a markup language.
+
+10. HTML is a base technology to start web development.
+
+11. Working with HTML does not require special software.
+
+12. HTML's current version is HTML5.
+
+13. Always save the HTML file with the `.html` extension.
+
+# HyperText Markup Language
+--------------------------------
+
+HyperText => HyperText means links.
+
+Markup => Markup means tags.
+
+Language => Language means a set of rules.
+
+# HTML Tags
+-------------------
+
+HTML tags are predefined keywords.
+
+HTML tags are enclosed within angle brackets (`<>`).
+
+HTML tags tell the browser how to display the content on a webpage.
+
+HTML tags are classified into two types:
+
+1. Pair tags
+2. Unpair tags
+
+## Pair Tags
+-------------------
+
+a. Tags that contain opening and closing tags are called pair tags.
+
+Example: `<p>..........</p>`
+
+b. Always close the end tag with a forward slash (`/`).
+
+c. Pair tags require data. Always keep the data between tags.
+
+d. Pair tags allow child tags also.
+
+e. Most HTML tags are pair tags.
+
+f. HTML pair tags are also known as container tags.
+
+## Unpair Tags
+--------------------
+
+a. Tags that contain only an opening tag and have no closing tag are called unpair tags.
+
+b. Unpair tags do not have closing tags.
+
+c. Unpair tags do not require data.
+
+d. Unpair tags are also known as void tags.
+
+# Attributes
+----------------------
+
+HTML attributes are used to add additional information to a tag.
+
+Always write attributes inside the HTML opening tag.
+
+You have to write attributes in key-value pairs.
+
+Syntax:
+
+`attributename="value"`
+
+Examples:
+
+`color="red"`
+
+`align="center"`
+
+If there is more than one attribute, separate them using spaces.
+
+You can create custom attributes to store tag information.
+
+Custom attributes start with the `data-*` property.
+
+You cannot access custom attributes directly in HTML. You have to use the JavaScript `dataset` property.
+
+# What is an Element?
+---------------------------
+
+An HTML element consists of an opening tag, content, and a closing tag.
+
+Example:
+
+`<p>hello</p>`
+
+Opening tag + Content + Closing tag
+
+HTML elements are classified into two types based on their behavior:
+
+1. Block-level elements
+2. Inline elements
+
+## 1. Block-Level Elements
+------------------------------------
+
+a. Block-level elements always start on a new line.
+
+b. Block-level elements take the full available width of their parent element.
+
+c. We are allowed to change the width and height of block-level elements using CSS.
+
+## 2. Inline Elements
+------------------------------------
+
+a. Inline elements do not start on a new line. They continue on the same line.
+
+b. Inline elements take the necessary width.
+
+c. We are normally not allowed to change the width and height of inline elements using CSS.
+
+
+Html Syntax
+-------------------------
+<!DOCTYPE html>
+<html>
+    <head>
+    </head>
+
+    <body>
+        <h1>Welcome to HTML</h1>
+        <p>This is my first webpage.</p>
+    </body>
+</html>
+
+
+Explanation of HTML Syntax
+1. <!DOCTYPE html>
+   - It tells the browser that we are using HTML5.
+   - It is called the document type declaration.
+2. <html>
+   - It is the root element of an HTML document.
+   - All other HTML elements are written inside this tag.
+3. <head>
+   - It contains information about the webpage.
+   - Example: title, metadata, CSS links, etc.
+
+4. <body>
+   - It contains the visible content of the webpage.
+   - Example: headings, paragraphs, images, tables, etc.
+
+# Which Tools Are Required to Develop HTML, CSS, and JS Code?
+---------------------------------------------------------------
+
+To develop HTML, CSS, and JS code, we require the following tools:
+
+## 1. Editor
+----------------
+
+HTML editors are used to write, edit, and manage HTML, CSS, and JS code.
+
+Examples:
+- Notepad
+- Notepad++
+- VS Code
+- Sublime Text, etc.
+
+## 2. Browsers
+----------------
+
+Browsers are used to run and execute HTML, CSS, and JS code.
+
+Examples:
+- Google Chrome
+- Mozilla Firefox
+- Microsoft Edge
+- Safari, etc.
+
+Heading Tags
+-----------------------------------
+HTML provides six heading tags to create main headings and subheadings on a webpage.
+
+Those are: <h1>, <h2>, <h3>, <h4>, <h5>, and <h6>.
+
+<h1> is used to create the biggest heading.
+
+<h2> to <h5> are used to create subheadings.
+
+<h6> is used to create the smallest heading.
+
+
+html paragraph tag
+----------------------------
+HTML provides <p> tag create the paragraphs on a webpage.
+before and after paragraph automatically the space.(margin)
+
+
+HTML Formatting Tags
+-------------------------------------------
+HTML provides different formatting tags to format and highlight the text on a webpage.
+These tags are used to make text bold, italic, underlined, highlighted, smaller, deleted, inserted, etc.
+
+1. List of HTML Formatting Tags
+Tag	Description
+<b>	Displays text in bold
+<strong>	Displays important text in bold
+<i>	Displays text in italic
+<em>	Emphasizes text in italic
+<u>	Underlines the text
+<mark>	Highlights the text
+<small>	Displays smaller text
+<big>	Displays bigger text (obsolete in HTML5)
+<del>	Displays deleted text with a strike-through
+<ins>	Displays inserted text with an underline
+<s>	Displays text with a strike-through
+<strike>	Displays strike-through text (obsolete in HTML5)
+<sub>	Displays subscript text
+<sup>	Displays superscript text
+<code>	Displays computer code
+<pre>	Displays preformatted text
+<kbd>	Represents keyboard input
+<samp>	Represents sample output
+<var>	Represents a variable
+<abbr>	Represents an abbreviation
+<cite>	Represents the title of a creative work
+<q>	Defines a short quotation
+<blockquote>	Defines a long quotation
+<bdi>	Isolates text direction
+<bdo>	Overrides text direction
